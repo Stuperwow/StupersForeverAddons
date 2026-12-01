@@ -1,6 +1,6 @@
 # Stuper's Forever Addons
 
-All 17 of my World of Warcraft Forever addons in one download. Unzip once and you have the lot. They're small, independent and only do their job when you use them. **AddonHub** puts all of them in one window, so you don't have to remember any commands.
+All 18 of my World of Warcraft Forever addons in one download. Unzip once and you have the lot. They're small, independent and only do their job when you use them. **AddonHub** puts all of them in one window, so you don't have to remember any commands.
 
 ## Install
 
@@ -30,7 +30,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 
 | Addon | Version | What it does | Open with |
 |---|---|---|---|
-| **AddonHub** | 1.6.1 | One window for all your addons: what each does, quick-action buttons and every command. Minimap button, keybind or slash command. | `/hub` |
+| **AddonHub** | 1.7.0 | One window for all your addons: what each does, quick-action buttons and every command. Minimap button, keybind or slash command. | `/hub` |
 | **AltMail** | 1.5.0 | Mailbox side panel: click an alt to fill in their name, mass-attach bag items, quick-select by category (ore, herbs, cloth...), and route items to alts or your bank alt with **Prep mail**. | Opens at a mailbox |
 | **AutoBoop** | 1.1.0 | Automatically `/boop`s friendly players as you pass them. | `/autoboop` |
 | **CarrotSwap** | 1.2.0 | Puts on Carrot on a Stick when you mount and swaps your old trinket back when you dismount. Checks itself every few seconds. | `/carrot` |
@@ -38,6 +38,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 | **CraftCooldowns** | 1.0.2 | Tracks crafting cooldowns (Mooncloth, transmutes, Salt Shaker...) on **all** your characters and pops up when one is ready. | `/ccd` |
 | **ElixirStack** | 1.0.1 | Shows which Forever flasks and elixirs stack, on item tooltips and in a planner, and learns the real rules from your own buffs. | `/stack` |
 | **GuildSpamFilter** | 1.0.0 | Hides guild recruitment spam from Trade chat, with a log so you can put back anything it got wrong. | `/gspam` |
+| **LevelLedger** | 1.0.0 | A ledger of every level: how long it took (exact, from `/played`, kept across logouts), XP and XP per hour, and gold earned and spent by source. Session history and other characters too. | `/ledger` |
 | **PocketTimer** | 1.0.0 | Countdown timers on your screen, e.g. "5m Food". | `/timer` |
 | **QuestBags** | 1.0.0 | Finds quest items in your bags and tells you which are safe to delete because their quest is done. | `/qb` |
 | **QuickMacros** | 1.1.0 | Makes character macros in a click: pick a spell, pick a template (heal on mouseover, attack + `/startattack`, warrior stance swaps...), done. | `/qm` |
@@ -53,7 +54,7 @@ Every addon also has its own `README.md` inside its folder with the full details
 ## Good to know
 
 - **Class-specific:** ScrollReader only does anything on mages and TotemSets only on shamans. They're harmless on other classes.
-- **Settings are kept** when you update. Your alts, notes, routes, timers and cooldowns aren't touched by installing a newer zip over the old one.
+- **Settings are kept** when you update. Your alts, notes, routes, timers, cooldowns and level history aren't touched by installing a newer zip over the old one.
 - **Third-party addons aren't included.** Questie, AtlasLoot, Auctionator and the rest aren't part of this pack, but AddonHub shows them (with their commands) if you have them installed.
 - **Keybinds:** AddonHub and ScrollReader can be bound under **Options > Keybindings > AddOns**.
 

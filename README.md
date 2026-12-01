@@ -1,6 +1,6 @@
 # Stuper's Forever Addons
 
-All 16 of my World of Warcraft Forever addons in one download. Unzip once and you have the lot. They're small, independent and only do their job when you use them. **AddonHub** puts all of them in one window, so you don't have to remember any commands.
+All 17 of my World of Warcraft Forever addons in one download. Unzip once and you have the lot. They're small, independent and only do their job when you use them. **AddonHub** puts all of them in one window, so you don't have to remember any commands.
 
 ## Install
 
@@ -30,16 +30,17 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 
 | Addon | Version | What it does | Open with |
 |---|---|---|---|
-| **AddonHub** | 1.5.0 | One window for all your addons: what each does, quick-action buttons and every command. Minimap button, keybind or slash command. | `/hub` |
+| **AddonHub** | 1.6.1 | One window for all your addons: what each does, quick-action buttons and every command. Minimap button, keybind or slash command. | `/hub` |
 | **AltMail** | 1.5.0 | Mailbox side panel: click an alt to fill in their name, mass-attach bag items, quick-select by category (ore, herbs, cloth...), and route items to alts or your bank alt with **Prep mail**. | Opens at a mailbox |
 | **AutoBoop** | 1.1.0 | Automatically `/boop`s friendly players as you pass them. | `/autoboop` |
 | **CarrotSwap** | 1.2.0 | Puts on Carrot on a Stick when you mount and swaps your old trinket back when you dismount. Checks itself every few seconds. | `/carrot` |
-| **CraftCooldowns** | 1.0.1 | Tracks crafting cooldowns (Mooncloth, transmutes, Salt Shaker...) on **all** your characters and pops up when one is ready. | `/ccd` |
+| **CCCheck** | 1.0.0 | Shows which crowd control works on an NPC, on its tooltip and as icons by your target, and learns which mobs are immune. | `/cccheck` |
+| **CraftCooldowns** | 1.0.2 | Tracks crafting cooldowns (Mooncloth, transmutes, Salt Shaker...) on **all** your characters and pops up when one is ready. | `/ccd` |
 | **ElixirStack** | 1.0.1 | Shows which Forever flasks and elixirs stack, on item tooltips and in a planner, and learns the real rules from your own buffs. | `/stack` |
 | **GuildSpamFilter** | 1.0.0 | Hides guild recruitment spam from Trade chat, with a log so you can put back anything it got wrong. | `/gspam` |
 | **PocketTimer** | 1.0.0 | Countdown timers on your screen, e.g. "5m Food". | `/timer` |
 | **QuestBags** | 1.0.0 | Finds quest items in your bags and tells you which are safe to delete because their quest is done. | `/qb` |
-| **QuickMacros** | 1.0.0 | Makes character macros in a click: pick a spell, pick a template (heal on mouseover, attack + `/startattack`...), done. | `/qm` |
+| **QuickMacros** | 1.1.0 | Makes character macros in a click: pick a spell, pick a template (heal on mouseover, attack + `/startattack`, warrior stance swaps...), done. | `/qm` |
 | **QuickTarget** | 1.1.1 | Target a player or mob by name, mark it and ping it with one button or keybind. | `/qt` |
 | **ScrollReader** | 1.0.0 | *Mages:* one button or keybind that casts Comprehend Scroll on the next unread scroll in your bags. | `/scrolls` |
 | **SleepingBagTimer** | 1.2.0 | Timer for the sleeping bag's Well Rested buff, a "stay in bed" banner until 3/3 stacks, and a warning before it runs out. | `/sbt` |

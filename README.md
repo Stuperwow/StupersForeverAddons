@@ -41,7 +41,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 | **LevelLedger** | 1.2.0 | A ledger of every level, zone and play session: time played (exact, from `/played`, kept across logouts), XP/hour, kills, quests, deaths, **rep per hour with each faction**, and gold by source. Sortable, searchable, AutoBiographer-style table for every character. | `/ledger` |
 | **PocketTimer** | 1.0.0 | Countdown timers on your screen, e.g. "5m Food". | `/timer` |
 | **QuestBags** | 1.0.0 | Finds quest items in your bags and tells you which are safe to delete because their quest is done. | `/qb` |
-| **QuickMacros** | 1.1.0 | Makes character macros in a click: pick a spell, pick a template (heal on mouseover, attack + `/startattack`, warrior stance swaps...), done. | `/qm` |
+| **QuickMacros** | 1.2.0 | Makes character macros in a click: pick a spell, pick a template (heal on mouseover, attack + `/startattack`, warrior stance swaps...), done. Heal macros can skip totems and NPCs (group members only). | `/qm` |
 | **QuickTarget** | 1.1.1 | Target a player or mob by name, mark it and ping it with one button or keybind. | `/qt` |
 | **ScrollReader** | 1.0.0 | *Mages:* one button or keybind that casts Comprehend Scroll on the next unread scroll in your bags. | `/scrolls` |
 | **SleepingBagTimer** | 1.2.0 | Timer for the sleeping bag's Well Rested buff, a "stay in bed" banner until 3/3 stacks, and a warning before it runs out. | `/sbt` |

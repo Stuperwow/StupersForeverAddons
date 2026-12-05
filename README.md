@@ -36,7 +36,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 | **CarrotSwap** | 1.2.0 | Puts on Carrot on a Stick when you mount and swaps your old trinket back when you dismount. Checks itself every few seconds. | `/carrot` |
 | **CCCheck** | 1.0.0 | Shows which crowd control works on an NPC, on its tooltip and as icons by your target, and learns which mobs are immune. | `/cccheck` |
 | **CraftCooldowns** | 1.1.0 | Tracks crafting cooldowns (Mooncloth, transmutes, Salt Shaker...) on **all** your characters and pops up at every login until you do the craft. | `/ccd` |
-| **ElixirStack** | 1.0.1 | Shows which Forever flasks and elixirs stack, on item tooltips and in a planner, and learns the real rules from your own buffs. | `/stack` |
+| **ElixirStack** | 1.0.2 | Shows which Forever flasks and elixirs stack, on item tooltips and in a planner, and learns the real rules from your own buffs. | `/stack` |
 | **GuildSpamFilter** | 1.0.0 | Hides guild recruitment spam from Trade chat, with a log so you can put back anything it got wrong. | `/gspam` |
 | **LevelLedger** | 1.2.0 | A ledger of every level, zone and play session: time played (exact, from `/played`, kept across logouts), XP/hour, kills, quests, deaths, **rep per hour with each faction**, and gold by source. Sortable, searchable, AutoBiographer-style table for every character. | `/ledger` |
 | **PocketTimer** | 1.0.0 | Countdown timers on your screen, e.g. "5m Food". | `/timer` |

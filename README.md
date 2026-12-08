@@ -45,7 +45,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 | **QuickTarget** | 1.1.1 | Target a player or mob by name, mark it and ping it with one button or keybind. | `/qt` |
 | **ScrollReader** | 1.0.0 | *Mages:* one button or keybind that casts Comprehend Scroll on the next unread scroll in your bags. | `/scrolls` |
 | **SleepingBagTimer** | 1.2.0 | Timer for the sleeping bag's Well Rested buff, a "stay in bed" banner until 3/3 stacks, and a warning before it runs out. | `/sbt` |
-| **StuperCheck** | 1.1.1 | Price checks from your Auctionator scans: type `!SC <item>` or `!PC <item>` in guild, party, raid or a whisper and it posts the price with an item link and when the AH was last scanned, or `/sc <item>` to check privately. Needs Auctionator. | `/sc` |
+| **StuperCheck** | 1.1.2 | Price checks from your Auctionator scans: type `!SC <item>` or `!PC <item>` in guild, party, raid or a whisper and it posts the price with an item link and when the AH was last scanned, or `/sc <item>` to check privately. Needs Auctionator. | `/sc` |
 | **TotemSets** | 1.1.0 | *Shamans:* shows all three totem sets at once instead of one at a time. | `/tsets` |
 | **WowheadLookup** | 1.0.1 | Type or shift-click anything to get its Forever Wowhead link, ready to copy. | `/wh` |
 | **ZoneNotes** | 1.1.0 | Reminder notes that pop up when you enter a zone, an Auction House city or an inn. | `/zn` |

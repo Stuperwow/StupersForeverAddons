@@ -1,6 +1,6 @@
 # Stuper's Forever Addons
 
-All 19 of my World of Warcraft Forever addons in one download. Unzip once and you have the lot. They're small, independent and only do their job when you use them. **AddonHub** puts all of them in one window, so you don't have to remember any commands.
+All 20 of my World of Warcraft Forever addons in one download. Unzip once and you have the lot. They're small, independent and only do their job when you use them. **AddonHub** puts all of them in one window, so you don't have to remember any commands.
 
 ## Install
 
@@ -30,7 +30,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 
 | Addon | Version | What it does | Open with |
 |---|---|---|---|
-| **AddonHub** | 1.8.2 | One window for all your addons: what each does, quick-action buttons and every command. Minimap button, keybind or slash command. | `/hub` |
+| **AddonHub** | 1.8.3 | One window for all your addons: what each does, quick-action buttons and every command. Minimap button, keybind or slash command. | `/hub` |
 | **AltMail** | 1.5.0 | Mailbox side panel: click an alt to fill in their name, mass-attach bag items, quick-select by category (ore, herbs, cloth...), and route items to alts or your bank alt with **Prep mail**. | Opens at a mailbox |
 | **AutoBoop** | 1.1.0 | Automatically `/boop`s friendly players as you pass them. | `/autoboop` |
 | **CarrotSwap** | 1.2.0 | Puts on Carrot on a Stick when you mount and swaps your old trinket back when you dismount. Checks itself every few seconds. | `/carrot` |
@@ -46,6 +46,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 | **ScrollReader** | 1.0.0 | *Mages:* one button or keybind that casts Comprehend Scroll on the next unread scroll in your bags. | `/scrolls` |
 | **SleepingBagTimer** | 1.2.0 | Timer for the sleeping bag's Well Rested buff, a "stay in bed" banner until 3/3 stacks, and a warning before it runs out. | `/sbt` |
 | **StuperCheck** | 1.1.2 | Price checks from your Auctionator scans: type `!SC <item>` or `!PC <item>` in guild, party, raid or a whisper and it posts the price with an item link and when the AH was last scanned, or `/sc <item>` to check privately. Needs Auctionator. | `/sc` |
+| **StuperTranslate** | 1.0.0 | Rough English translations right under Spanish messages in party, raid, guild, whispers and /say, a window of recent ones with **Copy** buttons for Google Translate, and `/es <english>` to reply in Spanish. Understands gamer slang (q, xq, tmb, porfa, jaja). | `/tr` |
 | **TotemSets** | 1.1.0 | *Shamans:* shows all three totem sets at once instead of one at a time. | `/tsets` |
 | **WowheadLookup** | 1.0.1 | Type or shift-click anything to get its Forever Wowhead link, ready to copy. | `/wh` |
 | **ZoneNotes** | 1.1.0 | Reminder notes that pop up when you enter a zone, an Auction House city or an inn. | `/zn` |

@@ -46,7 +46,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 | **ScrollReader** | 1.0.0 | *Mages:* one button or keybind that casts Comprehend Scroll on the next unread scroll in your bags. | `/scrolls` |
 | **SleepingBagTimer** | 1.2.0 | Timer for the sleeping bag's Well Rested buff, a "stay in bed" banner until 3/3 stacks, and a warning before it runs out. | `/sbt` |
 | **StuperCheck** | 1.1.2 | Price checks from your Auctionator scans: type `!SC <item>` or `!PC <item>` in guild, party, raid or a whisper and it posts the price with an item link and when the AH was last scanned, or `/sc <item>` to check privately. Needs Auctionator. | `/sc` |
-| **StuperTranslate** | 1.0.0 | Rough English translations right under Spanish messages in party, raid, guild, whispers and /say, a window of recent ones with **Copy** buttons for Google Translate, and `/es <english>` to reply in Spanish. Understands gamer slang (q, xq, tmb, porfa, jaja). | `/tr` |
+| **StuperTranslate** | 1.1.0 | Rough English translations right under Spanish messages in party, raid, guild, whispers and /say, a window of recent ones with **Copy** buttons for Google Translate, and `/es <english>` to reply in proper Spanish. Understands gamer slang (q, xq, tmb, porfa, jaja) and common misspellings. | `/tr` |
 | **TotemSets** | 1.1.0 | *Shamans:* shows all three totem sets at once instead of one at a time. | `/tsets` |
 | **WowheadLookup** | 1.0.1 | Type or shift-click anything to get its Forever Wowhead link, ready to copy. | `/wh` |
 | **ZoneNotes** | 1.1.0 | Reminder notes that pop up when you enter a zone, an Auction House city or an inn. | `/zn` |

@@ -1,6 +1,6 @@
 # Stuper's Forever Addons
 
-All 20 of my World of Warcraft Forever addons in one download. Unzip once and you have the lot. They're small, independent and only do their job when you use them. **AddonHub** puts all of them in one window, so you don't have to remember any commands.
+All 21 of my World of Warcraft Forever addons in one download. Unzip once and you have the lot. They're small, independent and only do their job when you use them. **AddonHub** puts all of them in one window, so you don't have to remember any commands.
 
 ## Install
 
@@ -30,7 +30,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 
 | Addon | Version | What it does | Open with |
 |---|---|---|---|
-| **AddonHub** | 1.8.3 | One window for all your addons: what each does, quick-action buttons and every command. Minimap button, keybind or slash command. | `/hub` |
+| **AddonHub** | 1.8.4 | One window for all your addons: what each does, quick-action buttons and every command. Minimap button, keybind or slash command. | `/hub` |
 | **AltMail** | 1.5.0 | Mailbox side panel: click an alt to fill in their name, mass-attach bag items, quick-select by category (ore, herbs, cloth...), and route items to alts or your bank alt with **Prep mail**. | Opens at a mailbox |
 | **AutoBoop** | 1.1.0 | Automatically `/boop`s friendly players as you pass them. | `/autoboop` |
 | **CarrotSwap** | 1.2.0 | Puts on Carrot on a Stick when you mount and swaps your old trinket back when you dismount. Checks itself every few seconds. | `/carrot` |
@@ -38,6 +38,7 @@ Delete the folders you don't want, or untick them in the in-game **AddOns** list
 | **CraftCooldowns** | 1.1.0 | Tracks crafting cooldowns (Mooncloth, transmutes, Salt Shaker...) on **all** your characters and pops up at every login until you do the craft. | `/ccd` |
 | **ElixirStack** | 1.0.2 | Shows which Forever flasks and elixirs stack, on item tooltips and in a planner, and learns the real rules from your own buffs. | `/stack` |
 | **GuildSpamFilter** | 1.0.0 | Hides guild recruitment spam from Trade chat, with a log so you can put back anything it got wrong. | `/gspam` |
+| **HDRTuner** | 1.0.0 | A window for HDR, picture and graphics console settings: sliders for HDR brightness, gamma, bloom and more, every graphics setting searchable, saved profiles and undo. | `/hdr` |
 | **LevelLedger** | 1.2.0 | A ledger of every level, zone and play session: time played (exact, from `/played`, kept across logouts), XP/hour, kills, quests, deaths, **rep per hour with each faction**, and gold by source. Sortable, searchable, AutoBiographer-style table for every character. | `/ledger` |
 | **PocketTimer** | 1.0.0 | Countdown timers on your screen, e.g. "5m Food". | `/timer` |
 | **QuestBags** | 1.0.0 | Finds quest items in your bags and tells you which are safe to delete because their quest is done. | `/qb` |
